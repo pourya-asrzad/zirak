@@ -20,7 +20,7 @@ export function ConsoleDemo() {
     <div id="demo" className="rounded-3xl bg-teal p-6 text-[#EAF3F1] shadow-[0_30px_60px_-30px_rgba(15,61,62,.6)]">
       <div className="mb-4 flex items-center gap-2">
         <span className="h-2.5 w-2.5 animate-pulse2 rounded-full bg-sun" />
-        <b>Zirak console</b>
+        <b>RDMC AI console</b>
         <span className="text-sm text-[#9FC0BB]">Scanning the market…</span>
       </div>
 

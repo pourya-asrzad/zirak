@@ -1,4 +1,4 @@
-# Zirak – English landing page (Next.js 14 + Tailwind + Framer Motion + Lucide)
+# RDMC AI – English landing page (Next.js 14 + Tailwind + Framer Motion + Lucide)
 
 npm install
 npm run dev     # http://localhost:3000

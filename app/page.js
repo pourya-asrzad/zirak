@@ -2,6 +2,7 @@ import { Logo } from "@/components/logo";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
+import { IntroVideo } from "@/components/intro-video";
 import { ConsoleDemo } from "@/components/console-demo";
 import { STATS, STEPS, FEED, CHAT } from "@/lib/content";
 import { cn } from "@/lib/utils";
@@ -13,24 +14,25 @@ export default function Page() {
     <>
       <header className="sticky top-0 z-10 border-b border-line bg-paper/90 backdrop-blur">
         <div className={cn(wrap, "flex items-center justify-between py-3")}>
-          <a href="#top" className="flex items-center gap-2.5 text-2xl font-black"><Logo size={36} />Zirak</a>
+          <a href="#top" className="flex items-center gap-2.5 text-2xl font-black"><Logo size={36} />RDMC AI</a>
           <nav className="flex items-center gap-6 text-[15px]">
             <a className="hidden md:block" href="#how">How it works</a>
             <a className="hidden md:block" href="#content">Content</a>
             <a className="hidden md:block" href="#support">Support</a>
-            <Button href="#demo" size="sm">See Zirak in action</Button>
+            <Button href="#demo" size="sm">See RDMC AI in action</Button>
           </nav>
         </div>
       </header>
 
       <main id="top">
+        <IntroVideo />
         <section className={cn(wrap, "grid items-center gap-12 pb-14 pt-16 lg:grid-cols-[1.1fr_1fr]")}>
           <div>
             <h1 className="text-[clamp(32px,4.6vw,58px)] font-extrabold leading-[1.15] tracking-tight text-teal">
               The SEO agent that knows your market and writes every day
             </h1>
             <p className="my-5 max-w-[34em] text-lg text-mut">
-              Zirak studies your competitors in your target country, publishes a new article every day, keeps older articles fresh, and answers your customers’ messages.
+              RDMC AI studies your competitors in your target country, publishes a new article every day, keeps older articles fresh, and answers your customers’ messages.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button href="#demo">Pick a country and watch it work</Button>
@@ -71,7 +73,7 @@ export default function Page() {
                 One article a day, built on data refreshed that same day
               </h2>
               <p className="mt-4 max-w-[30em] text-[17px] text-mut">
-                Zirak writes from this week’s search and ranking data, and picks the next topic from your keyword gaps. An article that drops in rankings gets rewritten automatically.
+                RDMC AI writes from this week’s search and ranking data, and picks the next topic from your keyword gaps. An article that drops in rankings gets rewritten automatically.
               </p>
             </div>
             <ul className="grid gap-3">
@@ -95,9 +97,9 @@ export default function Page() {
             ))}
           </Card>
           <div>
-            <h2 className="max-w-[20em] text-[clamp(26px,3.2vw,38px)] font-extrabold leading-tight text-teal">When a customer has a question, Zirak answers</h2>
+            <h2 className="max-w-[20em] text-[clamp(26px,3.2vw,38px)] font-extrabold leading-tight text-teal">When a customer has a question, RDMC AI answers</h2>
             <p className="mt-4 max-w-[30em] text-[17px] text-mut">
-              Zirak knows your products, policies, and order statuses, and replies in your brand voice. Only the cases that truly need a person reach your team.
+              RDMC AI knows your products, policies, and order statuses, and replies in your brand voice. Only the cases that truly need a person reach your team.
             </p>
           </div>
         </section>
@@ -105,11 +107,11 @@ export default function Page() {
         <section className="grid justify-items-center gap-5 bg-mist px-[5vw] py-24 text-center">
           <Logo size={56} />
           <h2 className="max-w-[18em] text-[clamp(26px,3.2vw,38px)] font-extrabold leading-tight text-teal">Your market is changing right now</h2>
-          <Button href="#demo" variant="sun">Get started with Zirak</Button>
+          <Button href="#demo" variant="sun">Get started with RDMC AI</Button>
         </section>
       </main>
 
-      <footer className="py-6 text-center text-[13px] text-mut">© Zirak. All rights reserved.</footer>
+      <footer className="py-6 text-center text-[13px] text-mut">© RDMC AI. All rights reserved.</footer>
     </>
   );
 }

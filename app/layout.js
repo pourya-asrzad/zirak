@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Zirak | Your personal SEO agent",
-  description: "Zirak scans your competitors in your target country, publishes and refreshes articles daily, and answers your customers.",
+  title: "RDMC AI | Your personal SEO agent",
+  description: "RDMC AI scans your competitors in your target country, publishes and refreshes articles daily, and answers your customers.",
 };
 
 export default function RootLayout({ children }) {
